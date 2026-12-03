@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Git Sync",
+  "description": "Lightweight Chrome Side Panel extension for one-directional synchronization of files from a local folder or GitHub repository into Google AI Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
